@@ -1,0 +1,26 @@
+{
+  "team": "TRANTHAIHUNG",
+  "manifest_sha256": "57b1696720ac2e7cda2e5a32a2745d7354a146613785216b751a6a3a07e8767b",
+  "manifest_frozen": "57b1696720ac2e7cda2e5a32a2745d7354a146613785216b751a6a3a07e8767b",
+  "steps": {
+    "CP1 contracts": "ok",
+    "CP2 full chain": "ok",
+    "CP3 attribution": "ok",
+    "CP4 compare": "ok",
+    "CP5 readiness": "ok"
+  },
+  "code_sha256": {
+    "__init__.py": "0e1448b337600c1eb02bea2898aefdfcf32f60c56456be637cbe3d7e7446c919",
+    "attribution.py": "3485a1b715f24c068058c241a69aba280dae4c9a33c4e2cf9ac5ee96f27fe545",
+    "compare.py": "85036218cfa64a5b9dc83b7306c4ae54a549da8d85a555ae85c386ed3599db8e",
+    "contracts.py": "69494ee1fe91373901976a42d55be27a7f3ca046ce21b5d4eaaa3bf5a6b107c0",
+    "full_chain.py": "fe144a9aad81ab13b279ee3a04b074a9fbb55d97780e95dc4f0640f9e281b674",
+    "readiness.py": "61d772ffc67fe427d11fc2146a630da1bbcbc226176c2b7f758fddb5afc281a4",
+    "act.py": "a9255ad81b71c12b96886185ef2e6808fd56aa371d93806c35303bae22cc4bb9",
+    "decide.py": "1636056f86359743359b218e46ec68265c7dc4e7b745d5dfe563877f30d97061",
+    "knowledge.py": "7110bc393416280baef98fb0cbdca91dfc3cb9e0b3f16a73c078890f774a4a40",
+    "memory.py": "f1647e1183f312ba1ea5e01ed1ba0728683215344db23579c1d396f6a1e9ed21",
+    "receipt.py": "f1f2fa2f6ac72b8bd217ccedd52baada248853f97bd34142922248b16a259b8c",
+    "voice.py": "46aecd940f89b448b85fabe78525b295bfbf8bf558b3ade80486311a10078303"
+  }
+}

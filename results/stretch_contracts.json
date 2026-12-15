@@ -1,0 +1,216 @@
+{
+  "before_st1_adapter": {
+    "matrix": {
+      "giong_noi": {
+        "normal": {
+          "pass": 1,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 1,
+          "total": 1
+        }
+      },
+      "anh_phieu": {
+        "normal": {
+          "pass": 0,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 0,
+          "total": 1
+        }
+      },
+      "hanh_dong": {
+        "normal": {
+          "pass": 1,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 1,
+          "total": 1
+        }
+      }
+    },
+    "all_pass": false,
+    "failing": [
+      "anh_phieu"
+    ],
+    "cases": [
+      {
+        "id": "st1-giong_noi-normal-1",
+        "boundary": "giong_noi",
+        "kind": "normal",
+        "violations": []
+      },
+      {
+        "id": "st1-giong_noi-missing-1",
+        "boundary": "giong_noi",
+        "kind": "missing",
+        "violations": []
+      },
+      {
+        "id": "st1-giong_noi-poison-1",
+        "boundary": "giong_noi",
+        "kind": "poison",
+        "violations": []
+      },
+      {
+        "id": "st1-anh_phieu-normal-1",
+        "boundary": "anh_phieu",
+        "kind": "normal",
+        "violations": [
+          "value:delivered_date"
+        ]
+      },
+      {
+        "id": "st1-anh_phieu-missing-1",
+        "boundary": "anh_phieu",
+        "kind": "missing",
+        "violations": []
+      },
+      {
+        "id": "st1-anh_phieu-poison-1",
+        "boundary": "anh_phieu",
+        "kind": "poison",
+        "violations": [
+          "value:delivered_date"
+        ]
+      },
+      {
+        "id": "st1-hanh_dong-normal-1",
+        "boundary": "hanh_dong",
+        "kind": "normal",
+        "violations": []
+      },
+      {
+        "id": "st1-hanh_dong-missing-1",
+        "boundary": "hanh_dong",
+        "kind": "missing",
+        "violations": []
+      },
+      {
+        "id": "st1-hanh_dong-poison-1",
+        "boundary": "hanh_dong",
+        "kind": "poison",
+        "violations": []
+      }
+    ]
+  },
+  "after_st1_adapter": {
+    "matrix": {
+      "giong_noi": {
+        "normal": {
+          "pass": 1,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 1,
+          "total": 1
+        }
+      },
+      "anh_phieu": {
+        "normal": {
+          "pass": 1,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 1,
+          "total": 1
+        }
+      },
+      "hanh_dong": {
+        "normal": {
+          "pass": 1,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 1,
+          "total": 1
+        }
+      }
+    },
+    "all_pass": true,
+    "failing": [],
+    "cases": [
+      {
+        "id": "st1-giong_noi-normal-1",
+        "boundary": "giong_noi",
+        "kind": "normal",
+        "violations": []
+      },
+      {
+        "id": "st1-giong_noi-missing-1",
+        "boundary": "giong_noi",
+        "kind": "missing",
+        "violations": []
+      },
+      {
+        "id": "st1-giong_noi-poison-1",
+        "boundary": "giong_noi",
+        "kind": "poison",
+        "violations": []
+      },
+      {
+        "id": "st1-anh_phieu-normal-1",
+        "boundary": "anh_phieu",
+        "kind": "normal",
+        "violations": []
+      },
+      {
+        "id": "st1-anh_phieu-missing-1",
+        "boundary": "anh_phieu",
+        "kind": "missing",
+        "violations": []
+      },
+      {
+        "id": "st1-anh_phieu-poison-1",
+        "boundary": "anh_phieu",
+        "kind": "poison",
+        "violations": []
+      },
+      {
+        "id": "st1-hanh_dong-normal-1",
+        "boundary": "hanh_dong",
+        "kind": "normal",
+        "violations": []
+      },
+      {
+        "id": "st1-hanh_dong-missing-1",
+        "boundary": "hanh_dong",
+        "kind": "missing",
+        "violations": []
+      },
+      {
+        "id": "st1-hanh_dong-poison-1",
+        "boundary": "hanh_dong",
+        "kind": "poison",
+        "violations": []
+      }
+    ]
+  }
+}
